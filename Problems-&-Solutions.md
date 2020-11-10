@@ -1,5 +1,3 @@
-# Problems & Solutions
-
 ## Authentication
 
 How do we can implement safe registration for municipality and policemen?
