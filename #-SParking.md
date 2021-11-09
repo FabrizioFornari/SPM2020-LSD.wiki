@@ -14,5 +14,5 @@ Administrations will take many benefits using this system:
 
 
 
-Drivers will 
+On the other hand, drivers will 
 * have online access everywhere 
