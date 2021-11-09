@@ -13,5 +13,6 @@ Administrations will take many benefits using this system:
 * multiple level of abstraction, having the possibility to add parking areas with custom pricing, single spots inside them and also linked sensors to update their status at realtime
 
 
+
 Drivers will 
 * have online access everywhere 
