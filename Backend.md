@@ -9,9 +9,18 @@
 
 ### `Spring`
 
-The **Spring Framework** provides a comprehensive programming and configuration model for modern Java-based applications - on any kind of deployment platform. A key element of Spring is infrastructural support at the application level: it focuses on the "plumbing" of enterprise applications so that teams can focus on application-level business logic, without unnecessary ties to specific deployment environments.
+The **Spring Framework** is an open-source project that provides a comprehensive programming and configuration model for modern Java-based applications - on any kind of deployment platform. A key element of Spring is infrastructural support at the application level, to quickly deploy a web application: it focuses on the "plumbing" of enterprise applications so that teams can focus on application-level business logic, without unnecessary ties to specific deployment environments.
 
 Spring also offers all components to develop application with different architectural levels, like we mentioned above:
 * MVC Controller, Spring components annotated with `@Controller`
 * Service Layer, i.e. Spring components annotated with `@Service`
 * Data Access Layer, i.e. Spring components annotated with `@Repository`
+
+More info on this link: [spring.io](https://spring.io/)
+
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Apache_Maven_logo.svg/1280px-Apache_Maven_logo.svg.png" width="600">
+
+### `Maven`
+
+Maven is a standard sotfware tool to manage Java-based application, helping us to build a project using its project object model (POM) and a set of plugins that can be added inside it.
