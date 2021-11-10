@@ -14,3 +14,5 @@ Firebase is a platform developed by Google for creating mobile and web applicati
 
 **Firebase Authentication** takes care of getting your users logged in and identified. This product is essential to getting some of the other products configured properly, especially if you need to restrict access to per-user data (which is what we want).
 What’s special about is that it makes easy to perform secure logins from frontend, which is incredibly difficult to implement correctly on your own, and handle the session using refreshed token, that can be passed as Authorization Bearer to backend controllers.
+
+More info on this link: [firebase.google.com/](https://firebase.google.com/)
