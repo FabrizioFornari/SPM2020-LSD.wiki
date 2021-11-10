@@ -21,7 +21,6 @@ On the other hand, also drivers will have some advantages:
 * single system to manage all parking's operations (find, book and pay) 
 * make some operations remotely, without interact physically with the vehicle
 <br />
-<br />
 
 ### `Actors`
 
