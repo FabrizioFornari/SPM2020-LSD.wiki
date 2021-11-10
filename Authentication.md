@@ -3,7 +3,7 @@
 <br />
 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Firebase_Logo.svg/1280px-Firebase_Logo.svg.png" width="600">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Firebase_Logo.svg/1280px-Firebase_Logo.svg.png" width="500">
 
 ### `Google Firebase`
 
@@ -16,6 +16,8 @@
 * Firebase Hosting — global web hosting
 
 **Firebase Authentication** takes care of getting your users logged in and identified. This product is essential to getting some of the other products configured properly, especially if you need to restrict access to per-user data (which is what we want).
-What’s special about is that it makes easy to perform secure logins from frontend, which is incredibly difficult to implement correctly on your own, and handle the session using refreshed token, that can be passed as Authorization Bearer to backend controllers.
+What’s special about is that it makes easy to perform secure logins from frontend, which is incredibly difficult to implement correctly on your own, and handle the session using refreshed token, that can be passed as Authorization Bearer to backend controllers, as we made in this project.
+
+In this way, with custom implemented security, we can parse the received token inside the server, get information and role of the logged user and then we can easily handle enpoints access for each request.
 
 More info available on the following link: [firebase.google.com](https://firebase.google.com/)
