@@ -2,6 +2,8 @@
 
 ### Google Firebase
 
+![](https://upload.wikimedia.org/wikipedia/commons/3/37/Firebase_Logo.svg)
+
 Firebase is a platform developed by Google for creating mobile and web applications, offering a large variety of services:
 * Authentication — user login and identity
 * Realtime Database — realtime, cloud hosted, NoSQL database
