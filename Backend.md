@@ -18,7 +18,7 @@ Spring also offers all components to develop application with different architec
 * Service Layer, i.e. Spring components annotated with `@Service`
 * Data Access Layer, i.e. Spring components annotated with `@Repository`
 
-More info on this link: [spring.io](https://spring.io/)
+More info available on the following link: [spring.io](https://spring.io/)
 <br />
 <br />
 <br />
@@ -31,7 +31,7 @@ Maven is a standard sotfware tool to manage Java-based application, helping us t
 
 Maven addresses two aspects of building software: how software is built, and its dependencies. Unlike earlier tools like Apache Ant, it uses conventions for the build procedure. An XML file describes the software project being built, its dependencies on other external modules and components, the build order, directories, and required plug-ins. It comes with pre-defined targets for performing certain well-defined tasks such as compilation of code and its packaging. Maven dynamically downloads Java libraries and Maven plug-ins from one or more repositories such as the Maven 2 Central Repository, and stores them in a local cache. This local cache of downloaded artifacts can also be updated with artifacts created by local projects.
 
-More info on this link: [maven.apache.org](https://maven.apache.org/)
+More info available on the following link: [maven.apache.org](https://maven.apache.org/)
 <br />
 <br />
 <br />
@@ -49,5 +49,5 @@ MongoDB has also many other features:
 * provides high availability with replica sets (also with free plan)
 * scales horizontally using sharding
 
-More info on this link: [mongodb.com](https://www.mongodb.com/)
+More info available on the following link: [mongodb.com](https://www.mongodb.com/)
 
