@@ -32,7 +32,7 @@ More info on this link: [maven.apache.org](https://maven.apache.org/)
 
 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Apache_Maven_logo.svg/1280px-Apache_Maven_logo.svg.png" width="600">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg" width="600">
 
 ### `MongoDB`
 
