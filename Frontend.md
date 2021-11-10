@@ -4,10 +4,17 @@ Frontend part provides a modern user-friendly interface for all users, and it is
 
 
 <img src="https://positivethinking.tech/wp-content/uploads/2021/01/Logo-Vuejs.png">
-
 ### `Vue.js`
 
-**Firebase** is a platform developed by Google for creating mobile and web applications, offering a large variety of services:
-https://www.spaceo.ca/what-is-vue-js-and-its-pros-and-cons/
+**Vue.js** is an open-source model–view frontend JavaScript framework for building user interfaces and single-page applications. It was developed as an alternative of Angular and thanks to its lightweight, low loading times and easy learning curve, it has become one of the most used framework today. It also has a modular structure to allow the installation of additional features, without make the entire package too heavy.
+
+One of the trickiest part of making a single page application is to mantain data correctness between routes and update information in a proper way. For this Vue has additional libraries that makes it much more easy to handle:
+* `Vuex` - it serves as a centralized store for all the components in an application, with rules ensuring that the state can only be mutated in a predictable fashion, with State Management Pattern
+* `Vue Router` - it provides an interface to change what is displayed on the page based on the current URL path, with modular component-based configuration, route params, query, wildcards and so on
+
+Vue has many features that made it so powerful:
+* components extend basic HTML elements to encapsulate reusable code
+* reactivity system that uses plain JavaScript objects and optimized re-rendering
+* Vue CLI for rapid application development
 
 More info on this link: [vuejs.org](https://vuejs.org/)
