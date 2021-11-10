@@ -18,7 +18,7 @@ Vue has many features that made it so powerful:
 * reactivity system that uses plain JavaScript objects and optimized re-rendering
 * Vue CLI for rapid application development
 
-More info on this link: [vuejs.org](https://vuejs.org/)
+More info available on the following link: [vuejs.org](https://vuejs.org/)
 <br />
 <br />
 <br />
@@ -28,4 +28,16 @@ More info on this link: [vuejs.org](https://vuejs.org/)
 
 ### `Axios`
 
-Axios is a simple promise based HTTP client for the browser and node.js, used to handle request to our backend rest api endpoints. It provides a simple to use library in a small package with a very extensible interface.
+Axios is a simple promise based HTTP client for the browser and node.js, used to handle request to our backend rest api endpoints. It can be installed as a npm module or be imported in script tag, providing a easy to use library in a small package with a very extensible interface. 
+
+Other features of this software are:
+* Make XMLHttpRequests from the browser
+* Make http requests from node.js
+* Supports the Promise API
+* Intercept request and response
+* Transform request and response data
+* Cancel requests
+* Automatic transforms for JSON data
+* Client side support for protecting against XSRF
+
+More info available on the following link: [axios-http.com](https://axios-http.com/)
