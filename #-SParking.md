@@ -28,3 +28,12 @@ There are 3 main actors interacting in the common application, each of them havi
 **Drivers** can see all parking areas and single parking slots without register inside the application, but they have to create an account to book a parking, extends existing tickets and manage their vehicles.
 
 **Policemans** have all the driver's features, but in addition, they can be linked to a municipality and use extra functions to see if a vehicle has valid ticket to stay in a specific position and receive realtime notification if a parking slot is been occupied abusively.
+
+
+### Parkings
+
+As mentioned before, municipalities can manage their parkings directly on the online map, with different levels of abstraction, like real parking areas:
+
+1. create a Parking Area with number and type of available slots, price/hour and opening time range
+2. create a Parking Slot, inside an existing area, assigning it a specific type of vehicle and a position on the map
+3. link a physical Sensor to a parking slot, to update in realtime its status and notify if it is occupied abusively
