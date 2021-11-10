@@ -1,4 +1,6 @@
-## Parking solution for a smart city environment
+### Parking solution for a smart city environment
+
+***
 
 **Sparking** is a Unicam project developed to propose a clever solution to handle parkings in a smart city context, but not only. Find parking is actually a big problem in our country and it can be improved using tecnology; but at the same time, most of our city are not even close to be considered smart enough to resolve the problem at all. So the change need to be gradual but larger as possible, encouraging all to adopt a better system.
 
