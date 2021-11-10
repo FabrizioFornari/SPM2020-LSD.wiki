@@ -19,3 +19,13 @@ Vue has many features that made it so powerful:
 * Vue CLI for rapid application development
 
 More info on this link: [vuejs.org](https://vuejs.org/)
+<br />
+<br />
+<br />
+
+
+<img src="https://axios-http.com/assets/logo.svg">
+
+### `Axios`
+
+Axios is a simple promise based HTTP client for the browser and node.js, used to handle request to our backend rest api endpoints. It provides a simple to use library in a small package with a very extensible interface.
