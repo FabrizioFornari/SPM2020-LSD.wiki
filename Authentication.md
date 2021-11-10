@@ -2,7 +2,7 @@
 
 ### Google Firebase
 
-![](https://banner2.cleanpng.com/20180530/azy/kisspng-firebase-cloud-messaging-mobile-backend-as-a-servi-firebase-5b0e46d870a5a2.4474130015276622964614.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Firebase_Logo.svg/1280px-Firebase_Logo.svg.png)
 
 Firebase is a platform developed by Google for creating mobile and web applications, offering a large variety of services:
 * Authentication — user login and identity
