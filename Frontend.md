@@ -4,6 +4,7 @@ Frontend part provides a modern user-friendly interface for all users, and it is
 
 
 <img src="https://positivethinking.tech/wp-content/uploads/2021/01/Logo-Vuejs.png">
+
 ### `Vue.js`
 
 **Vue.js** is an open-source model–view frontend JavaScript framework for building user interfaces and single-page applications. It was developed as an alternative of Angular and thanks to its lightweight, low loading times and easy learning curve, it has become one of the most used framework today. It also has a modular structure to allow the installation of additional features, without make the entire package too heavy.
