@@ -13,6 +13,15 @@ Administrations will take many benefits using this system:
 * multiple level of abstraction, having the possibility to add parking areas with custom pricing, single spots inside them and also linked sensors to update their status at realtime
 
 
+On the other hand, also drivers will have some advantages:
+* online access to see all available parkings inside the map
+* single system to manage all parking's operations (find, book and pay) 
+* make some operations remotely, without interact physically with the vehicle
 
-On the other hand, drivers will receive 
-* have online access everywhere 
+
+### Actors
+
+There are 3 main actors interacting in the common application, each of them having specific role and features to use.
+**Admininistrations**, after been registered to the system, can upload new parkings, modify their settings, insert geolocated parking slots and monitor the realtime status through physical sensors (where and if they are installed).
+**Drivers** can see all parking areas and single parking slots without register inside the application, but they have to create an account to book a parking, extends existing tickets and manage their vehicles.
+**Policemans** have all the driver's features, but in addition, they can be linked to a municipality and use extra functions to see if a vehicle has valid ticket to stay in a specific position and receive realtime notification if a parking slot is been occupied abusively.
