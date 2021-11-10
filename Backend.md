@@ -3,7 +3,9 @@
 * **Services** - The middleware between controller and repository. Gather data from controller, performs validation and business logic, and calling repositories for data manipulation.
 * **Repositories** - layer for interaction with models and performing DB operations
 * **Models** - common Java pojo objects with fields, getters and setters
-<br /><br />
+<br />
+<br />
+<br />
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Spring_Framework_Logo_2018.svg/1280px-Spring_Framework_Logo_2018.svg.png" width="600">
 
