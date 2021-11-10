@@ -9,4 +9,9 @@
 
 ### `Spring`
 
-The **Spring Framework** provides a comprehensive programming and configuration model for modern Java-based applications - on any kind of deployment platform. A key element of Spring is infrastructural support at the application level: it focuses on the "plumbing" of enterprise applications so that teams can focus on application-level business logic, without unnecessary ties to specific deployment environments
+The **Spring Framework** provides a comprehensive programming and configuration model for modern Java-based applications - on any kind of deployment platform. A key element of Spring is infrastructural support at the application level: it focuses on the "plumbing" of enterprise applications so that teams can focus on application-level business logic, without unnecessary ties to specific deployment environments.
+
+Spring also offers all components to develop application with different architectural levels, like we mentioned above:
+* MVC Controller, Spring components annotated with `@Controller`
+* Service Layer, i.e. Spring components annotated with `@Service`
+* Data Access Layer, i.e. Spring components annotated with `@Repository`
