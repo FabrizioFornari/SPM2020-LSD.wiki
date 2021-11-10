@@ -24,6 +24,28 @@ More info available on the following link: [vuejs.org](https://vuejs.org/)
 <br />
 
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Leaflet_logo.svg/1200px-Leaflet_logo.svg.png" width="600">
+
+### `Leaflet`
+
+Axios is a simple promise based HTTP client for the browser and node.js, used to handle request to our backend rest api endpoints. It can be installed as a npm module or be imported in script tag, providing a easy to use library in a small package with a very extensible interface. 
+
+Other features of this software are:
+* Make XMLHttpRequests from the browser
+* Make http requests from node.js
+* Supports the Promise API
+* Intercept request and response
+* Transform request and response data
+* Cancel requests
+* Automatic transforms for JSON data
+* Client side support for protecting against XSRF
+
+More info available on the following link: [axios-http.com](https://axios-http.com/)
+<br />
+<br />
+<br />
+
+
 <img src="https://axios-http.com/assets/logo.svg">
 
 ### `Axios`
