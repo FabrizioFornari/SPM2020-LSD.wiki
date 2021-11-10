@@ -3,7 +3,7 @@ Frontend part provides a modern user-friendly interface for all users, and it is
 <br />
 
 
-<img src="https://positivethinking.tech/wp-content/uploads/2021/01/Logo-Vuejs.png">
+<img src="https://positivethinking.tech/wp-content/uploads/2021/01/Logo-Vuejs.png" width="500">
 
 ### `Vue.js`
 
@@ -24,7 +24,7 @@ More info available on the following link: [vuejs.org](https://vuejs.org/)
 <br />
 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Leaflet_logo.svg/1200px-Leaflet_logo.svg.png" width="600">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Leaflet_logo.svg/1200px-Leaflet_logo.svg.png" width="500">
 
 ### `Leaflet`
 
