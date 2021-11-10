@@ -24,3 +24,5 @@ More info on this link: [spring.io](https://spring.io/)
 ### `Maven`
 
 Maven is a standard sotfware tool to manage Java-based application, helping us to build a project using its project object model (POM) and a set of plugins that can be added inside it.
+
+Maven addresses two aspects of building software: how software is built, and its dependencies. Unlike earlier tools like Apache Ant, it uses conventions for the build procedure. Only exceptions need to be specified. An XML file describes the software project being built, its dependencies on other external modules and components, the build order, directories, and required plug-ins. It comes with pre-defined targets for performing certain well-defined tasks such as compilation of code and its packaging. Maven dynamically downloads Java libraries and Maven plug-ins from one or more repositories such as the Maven 2 Central Repository, and stores them in a local cache. This local cache of downloaded artifacts can also be updated with artifacts created by local projects.
