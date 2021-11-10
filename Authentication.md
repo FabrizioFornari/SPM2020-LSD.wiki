@@ -2,7 +2,7 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Firebase_Logo.svg/1280px-Firebase_Logo.svg.png" width="600">
 
-### Google Firebase
+### `Google Firebase`
 
 Firebase is a platform developed by Google for creating mobile and web applications, offering a large variety of services:
 * Authentication — user login and identity
