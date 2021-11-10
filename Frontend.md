@@ -28,19 +28,16 @@ More info available on the following link: [vuejs.org](https://vuejs.org/)
 
 ### `Leaflet`
 
-Axios is a simple promise based HTTP client for the browser and node.js, used to handle request to our backend rest api endpoints. It can be installed as a npm module or be imported in script tag, providing a easy to use library in a small package with a very extensible interface. 
+**Leaflet** is an open-source lightweight library, based on JavaScript, used to build maps on web application. It works with raster tiles, provided by external services like OpenStreetMap, with different controls and features that makes it very appreciated. This library can be installed as a npm module or imported from script tag, it is compatible with all major browsers and can be integrated with many other custom made service made by users, like routing system to trace path between to points. 
 
-Other features of this software are:
-* Make XMLHttpRequests from the browser
-* Make http requests from node.js
-* Supports the Promise API
-* Intercept request and response
-* Transform request and response data
-* Cancel requests
-* Automatic transforms for JSON data
-* Client side support for protecting against XSRF
+Other key elements of Leaflet are:
+* Raster type objects, like TileLayer and ImageOverlay
+* Vector type objects, such as Path, Polygon, and other specific types like Circle
+* Grouped type objects, like LayerGroup, FeatureGroup and GeoJSON
+* Controls objects, such as Zoom, Layers, etc.
+* Events trigger by some actions done with other objects
 
-More info available on the following link: [axios-http.com](https://axios-http.com/)
+More info available on the following link: [leafletjs.com](https://leafletjs.com)
 <br />
 <br />
 <br />
@@ -50,7 +47,7 @@ More info available on the following link: [axios-http.com](https://axios-http.c
 
 ### `Axios`
 
-Axios is a simple promise based HTTP client for the browser and node.js, used to handle request to our backend rest api endpoints. It can be installed as a npm module or be imported in script tag, providing a easy to use library in a small package with a very extensible interface. 
+**Axios** is a simple promise based HTTP client for the browser and node.js, used to handle request to our backend rest api endpoints. It can be installed as a npm module or be imported in script tag, providing a easy to use library in a small package with a very extensible interface. 
 
 Other features of this software are:
 * Make XMLHttpRequests from the browser
