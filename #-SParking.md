@@ -5,7 +5,8 @@
 **Sparking** is a Unicam project developed to propose a clever solution to handle parkings in a smart city context, but not only. Find parking is actually a big problem in our country and it can be improved using tecnology; but at the same time, most of our city are not even close to be considered smart enough to resolve the problem at all. So the change need to be gradual but larger as possible, encouraging all to adopt a better system.
 
 The platform aims to help both sides involved in this scenario, giving an easy and intuitive tool to handle all the operations. With the same online geo-localized system, _administrations_ will manage all parkings areas in their territory remotely and _drivers_ will be able to search, find and book right ones for their needs. As we mentioned before, the software need to be integrated with current situation, to allow management of all parkings and not only the most tecnological ones, improving automation and security of operations.
-
+<br />
+<br />
 
 ### `Advantages`
 
@@ -19,7 +20,8 @@ On the other hand, also drivers will have some advantages:
 * online access to see all available parkings inside the map
 * single system to manage all parking's operations (find, book and pay) 
 * make some operations remotely, without interact physically with the vehicle
-
+<br />
+<br />
 
 ### `Actors`
 
@@ -30,7 +32,8 @@ There are 3 main actors interacting in the common application, each of them havi
 **Drivers** can see all parking areas and single parking slots without register inside the application, but they have to create an account to book a parking, extends existing tickets and manage their vehicles.
 
 **Policemans** have all the driver's features, but in addition, they can be linked to a municipality and use extra functions to see if a vehicle has valid ticket to stay in a specific position and receive realtime notification if a parking slot is been occupied abusively.
-
+<br />
+<br />
 
 ### `Parkings`
 
