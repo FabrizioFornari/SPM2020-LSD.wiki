@@ -19,8 +19,9 @@ Spring also offers all components to develop application with different architec
 * Data Access Layer, i.e. Spring components annotated with `@Repository`
 
 More info on this link: [spring.io](https://spring.io/)
-
-
+<br />
+<br />
+<br />
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Apache_Maven_logo.svg/1280px-Apache_Maven_logo.svg.png" width="600">
 
@@ -31,8 +32,9 @@ Maven is a standard sotfware tool to manage Java-based application, helping us t
 Maven addresses two aspects of building software: how software is built, and its dependencies. Unlike earlier tools like Apache Ant, it uses conventions for the build procedure. An XML file describes the software project being built, its dependencies on other external modules and components, the build order, directories, and required plug-ins. It comes with pre-defined targets for performing certain well-defined tasks such as compilation of code and its packaging. Maven dynamically downloads Java libraries and Maven plug-ins from one or more repositories such as the Maven 2 Central Repository, and stores them in a local cache. This local cache of downloaded artifacts can also be updated with artifacts created by local projects.
 
 More info on this link: [maven.apache.org](https://maven.apache.org/)
-
-
+<br />
+<br />
+<br />
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg" width="600">
 
