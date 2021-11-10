@@ -7,7 +7,7 @@
 <br />
 <br />
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Spring_Framework_Logo_2018.svg/1280px-Spring_Framework_Logo_2018.svg.png" width="600">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Spring_Framework_Logo_2018.svg/1280px-Spring_Framework_Logo_2018.svg.png" width="500">
 
 ### `Spring`
 
@@ -23,7 +23,7 @@ More info available on the following link: [spring.io](https://spring.io/)
 <br />
 <br />
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Apache_Maven_logo.svg/1280px-Apache_Maven_logo.svg.png" width="600">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Apache_Maven_logo.svg/1280px-Apache_Maven_logo.svg.png" width="500">
 
 ### `Maven`
 
@@ -36,7 +36,7 @@ More info available on the following link: [maven.apache.org](https://maven.apac
 <br />
 <br />
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg" width="600">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg" width="500">
 
 ### `MongoDB`
 
