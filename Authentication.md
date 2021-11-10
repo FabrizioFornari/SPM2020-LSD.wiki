@@ -10,5 +10,5 @@ Firebase is a platform developed by Google for creating mobile and web applicati
 * Cloud Functions — “serverless”, event driven backend
 * Firebase Hosting — global web hosting
 
-Firebase Authentication takes care of getting your users logged in and identified. This product is essential to getting some of the other products configured properly, especially if you need to restrict access to per-user data (which nearly every app will want to do).
-What’s special about is that it makes easy to perform secure logins from frontend, which is incredibly difficult to implement correctly on your own, and handle the 
+**Firebase Authentication** takes care of getting your users logged in and identified. This product is essential to getting some of the other products configured properly, especially if you need to restrict access to per-user data (which is what we want).
+What’s special about is that it makes easy to perform secure logins from frontend, which is incredibly difficult to implement correctly on your own, and handle the session using refreshed token, that can be passed as Authorization Bearer to backend controllers.
